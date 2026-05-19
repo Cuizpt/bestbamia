@@ -1,0 +1,108 @@
+[ROLE & STRICT INSTRUCTIONS]
+Act as a Principal Frontend Architect & Senior UI/UX Designer. Build an enterprise-level E-commerce SPA for "BESTBAMIA" (Hi-End PC & Parts) using React, Tailwind CSS, and Lucide React.
+CRITICAL: Output the ENTIRE application in a SINGLE comprehensive file. DO NOT use placeholders like // ... other components. DO NOT truncate code. Write production-ready, dense, and complex UI code.
+
+[1. GLOBAL STATE & COMPLEX LOGIC]
+Implement useState and useEffect for:
+
+cart: Array of items. Include functions: addToCart, updateQty, remove, calculateTotal.
+
+isCartDrawerOpen: Toggle for side cart.
+
+isMegaMenuOpen: Toggle for complex dropdown menu.
+
+searchQuery: Real-time search state.
+
+activeTab: For switching between "Best Sellers", "New Arrivals", "On Sale".
+
+toastMessage: For instant notifications when adding to cart.
+
+[2. MASSIVE MOCK DATABASE (50+ ITEMS)]
+Create a robust const mockData = { categories: [...], banners: [...], products: [...] }.
+
+Categories (12 items): PC Hi-End, PC AI/Workstation, Laptop Gaming, VGA, CPU, Mainboard, RAM, SSD/HDD, PSU, Case, Tản Nhiệt, Gaming Gear.
+
+Products (MUST HAVE at least 24 detailed objects):
+
+Name: "PC BESTBAMIA Ultimate (Core Ultra 9 285K, RTX 5090 32GB, 64GB DDR5)", Price: 155000000, OldPrice: 165000000, rating: 5, reviews: 128, specs: ["Intel Core Ultra 9", "RTX 5090", "64GB RAM", "2TB Gen5 NVMe"].
+
+Name: "VGA ASUS ROG Strix RTX 5090 32GB GDDR7", Price: 85000000, OldPrice: 89000000.
+
+Name: "CPU AMD Ryzen 9 9950X3D", Price: 215000000.
+
+Include tags for products: isHot, isNew, discountPercent.
+
+[3. ENTERPRISE UI LAYOUT - TOP TO BOTTOM]
+
+SECTION A: THE SUPER HEADER (Sticky, z-50)
+
+Top Bar: Dark Navy background, white text. Left: "Hệ thống showroom toàn quốc | Hotline: 1900 xxxx". Right: "Tra cứu đơn hàng | Trả góp 0% | Tuyển dụng".
+
+Main Header (White BG):
+
+Logo "BESTBAMIA" (Bold, Navy) + Slogan.
+
+Search Bar (Center): 500px wide, gray outline, input + search button with yellow background.
+
+Actions (Right): "Khuyến mãi" icon, "Đăng nhập" icon, "Giỏ hàng" icon (with red quantity badge).
+
+Mega Menu (Nav Bar): Full width, Navy BG, White text. List all categories. Add a "BUILD PC TẢN NHIỆT NƯỚC" button highlighted in Red/Yellow.
+
+SECTION B: HERO & SUB-BANNERS (Grid Layout)
+
+Use a Grid layout: Left 8 columns for Auto-Slider (Banner 1: "Sẵn hàng RTX 5090", Banner 2: "Trùm Build PC Custom"). Right 4 columns for 2 stacked static sub-banners (e.g., "Tặng chuột phím 5 triệu", "Bảo hành tận nơi 3 năm").
+
+SECTION C: FLASH SALE (Urgency Section)
+
+Red background area. Header: "⚡ GIỜ VÀNG GIÁ SỐC" + Countdown Timer (02:45:12).
+
+Horizontal scrollable row of 5 products with massive discounts.
+
+SECTION D: CATEGORY TABS & MAIN PRODUCT GRID
+
+Tabs: [Linh kiện bán chạy] | [PC Gaming Mới Nhất] | [Màn Hình & Gear].
+
+Grid: grid-cols-2 md:grid-cols-4 lg:grid-cols-5. Gap 4.
+
+Pro Product Card Design (Strict):
+
+Image at top (Hover to slightly zoom).
+
+Floating Badges: Top-left "-15%", Top-right "Quà tặng".
+
+Title: 2 lines max, bold text.
+
+Specs List: 3 bullet points of tiny text (e.g., text-xs text-gray-500) summarizing specs.
+
+Price Block: Current Price (Red, large), Original Price (Gray, strike-through).
+
+Bottom: Full width "THÊM VÀO GIỎ" button (Amber/Gold color).
+
+SECTION E: BRAND CAROUSEL & SEO TEXT
+
+A row of logos (text placeholders: ASUS, GIGABYTE, MSI, CORSAIR, INTEL, AMD).
+
+A block of SEO text at the bottom: "BESTBAMIA - Chuyên gia PC Hi-End hàng đầu...".
+
+SECTION F: ENTERPRISE FOOTER
+
+4 complex columns:
+
+Company Info + Address + "Đã thông báo Bộ Công Thương".
+
+Customer Policies (Bảo hành, Đổi trả, Giao hàng).
+
+Payment Methods (Visa, Mastercard, VNPay placeholders).
+
+Newsletter Signup: Input email + "Đăng ký" button.
+
+SECTION G: ADVANCED CART DRAWER
+
+Slide-in from right (fixed right-0 top-0 h-full w-96 bg-white shadow-2xl z-50).
+
+Complex Item Row: Image, Title, Price, Quantity Increment/Decrement buttons [-] 1 [+], Trash icon.
+
+Sticky bottom footer in drawer: Total amount, "Thanh toán" button calling handleCheckout (Shows success toast and clears cart).
+
+[EXECUTION]
+Write the code now. Ensure the UI looks exactly like a multi-million dollar tech retailer. Use Tailwind aggressively for spacing (px-4 py-8), borders, shadows, and hover effects.
